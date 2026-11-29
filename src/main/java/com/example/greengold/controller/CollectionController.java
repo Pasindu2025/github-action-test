@@ -96,7 +96,7 @@ public class CollectionController {
                 .sum();
     }
 
-    // CollectionController.java
+
     @GetMapping("/salary/{empId}")
     public Double getMonthlySalary(@PathVariable String empId) {
         LocalDate start = LocalDate.now().withDayOfMonth(1); // Maase mul date eka
