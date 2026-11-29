@@ -89,7 +89,7 @@ public class CollectionController {
     public Double getTotalWeight(@PathVariable String empId) {
         List<DailyCollection> collections = repository.findAll();
 
-        // Null checks dammama error eka nathi wenawa
+
         return collections.stream()
                 .filter(c -> c.getEmpId() != null && c.getEmpId().trim().equals(empId.trim()))
                 .mapToDouble(DailyCollection::getWeight)
